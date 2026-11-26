@@ -129,12 +129,12 @@ The library itself will have no runtime dependencies beyond the Python standard 
 ## Roadmap
 
 - [ ] **M1: Spec and indexer.** Publish the specification with code generation (Pydantic v2), and build the node store and the diff engine. Add the adapters `bundestag` (XML) and `markdown`, and set up CI.
-- [ ] **M2: Gateway and map-reduce.** Build the gateway (LiteLLM, vLLM backend) with a validation retry chain, checks A, B and D, and the map-reduce pipeline. Run a shadow run against an existing one-shot pipeline and publish an open-model benchmark.
+- [ ] **M2: Gateway and map-reduce.** Build the gateway (LiteLLM, vLLM backend) with a validation retry chain, checks A, B and D, and the map-reduce pipeline. Run a shadow run against an existing one-shot pipeline and start the open-model benchmark.
 - [ ] **M3: Paraphrase check and release 0.1.** Add check C (NLI, calibrated), the adapter `landtag` (PDF via Docling, reference: Hessian Landtag, with a configuration schema), and the OParl mapping with contract tests. Build a gold set and an adversarial set, publish a model comparison report, and release 0.1.
 - [ ] **M4: OER generator.** Build the OER generator templates and the balance gate (check E), and run a partner review. Start the inspector web component.
 - [ ] **M5: Output formats and classroom tests.** Add easy-language output and export to Markdown, PDF and H5P. Take the inspector live and run classroom tests.
 - [ ] **M6: Release 1.0.** Incorporate the feedback, write onboarding docs for new corpora, and release 1.0.
-- [ ] **After 2027 (non-code).** Onboard further state parliaments through configuration together with the community, run an OParl pilot, publish a bench leaderboard, and set up governance.
+- [ ] **Second Stage, Dec 2027 – Mar 2028 (non-code).** Onboard further state parliaments through configuration together with the community, run an OParl pilot, publish a bench leaderboard, and set up governance.
 
 ## Contributing
 
